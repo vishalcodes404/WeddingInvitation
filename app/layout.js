@@ -1,4 +1,5 @@
 import './globals.css'
+import { Analytics } from '@vercel/analytics/react'
 
 export const metadata = {
   title: 'Vysakh & Sandra | Wedding Invitation — 13 Dec 2026',
@@ -26,7 +27,10 @@ export default function RootLayout({ children }) {
         <link rel="preload" href="/curtain-intro.mp4" as="video" type="video/mp4" />
         <link rel="preload" href="/curtain-poster.jpg" as="image" />
       </head>
-      <body>{children}</body>
+      <body>
+        {children}
+        <Analytics />
+      </body>
     </html>
   )
 }
